@@ -1,0 +1,50 @@
+
+# ==========================================
+# CuatrIAada - Archivos excluidos de GitHub
+# ==========================================
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editores
+.vscode/
+.idea/
+
+# Videos originales y grabaciones
+videos/
+
+# Resultados generados
+resultados/
+
+# Copias historicas y experimentos
+historico/
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+
+# Configuracion local y secretos
+.env
+.env.*
+!.env.example
+
+# Archivos grandes de video
+*.mp4
+*.mov
+*.avi
+*.mkv

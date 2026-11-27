@@ -1,0 +1,30 @@
+{
+    "imagen_referencia": "tirada_59_39.jpg",
+    "orientacion": "vista_desde_camara",
+    "alambres": {
+        "alambre_izquierdo": [
+            [
+                282,
+                313
+            ],
+            [
+                291,
+                257
+            ]
+        ],
+        "alambre_derecho": [
+            [
+                367,
+                315
+            ],
+            [
+                357,
+                259
+            ]
+        ]
+    },
+    "zona_activa": {
+        "PULGAR": "alambre_izquierdo",
+        "MANO": "alambre_derecho"
+    }
+}
